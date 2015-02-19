@@ -1,0 +1,1 @@
+* Delphi.IDC from [Dietrich Teickner](mailto:dietrich_teickner@arcor.de) search for delphi class definitions.
